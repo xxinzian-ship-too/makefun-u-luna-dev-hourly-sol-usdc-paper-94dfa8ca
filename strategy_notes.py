@@ -161,4 +161,5 @@ def sanity_checks():
 
 
 if __name__ == "__main__":
+    # Revised after review: sanity gate runs before any paper trade.
     print("sanity", sanity_checks())
