@@ -149,4 +149,5 @@ def on_batch(state, batch):
     return sells + buys
 
 if __name__ == "__main__":
+    # Revised 2026-12-22: strategy notes added alongside the bot.
     makefun_bars.run(on_batch)
